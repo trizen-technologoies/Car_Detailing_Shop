@@ -1,0 +1,312 @@
+/* ---------------------------------------------------------------
+   Obsidian Detail. Colours and type live here; change these to re-brand.
+   Shared by the site and the owner's side.
+   --------------------------------------------------------------- */
+:root {
+  --obsidian: #09090b;
+  --graphite: #131417;
+  --steel: #1c1d21;
+  --bone: #ecebe6;
+  --muted: rgba(236, 235, 230, 0.62);
+  --faint: rgba(236, 235, 230, 0.38);
+  --line: rgba(236, 235, 230, 0.13);
+  --line-strong: rgba(236, 235, 230, 0.28);
+  --good: #9fe3c5;
+  --warn: #f3d08e;
+  --bad: #f3b6a8;
+
+  /* The one accent: the faint rainbow sheen of real obsidian, and of swirl marks under a light. */
+  --sheen: linear-gradient(100deg, #f2f3f5 0%, #c6ebe5 18%, #e2d6fb 36%, #f7e8cc 54%, #cfe2fa 72%, #f2f3f5 90%);
+
+  /* One family in two widths: stretched wide and heavy for headlines, normal for reading. */
+  --font: 'Archivo Variable', 'Arial', sans-serif;
+  --wide: 125%;
+
+  --size-hero: clamp(34px, 5.4vw, 104px); /* lines over the opening */
+  --size-title: clamp(40px, 6.4vw, 120px); /* section titles */
+  --size-deck: clamp(17px, 1.35vw, 21px);
+
+  --gutter: clamp(16px, 3.6vw, 56px);
+  --radius: 20px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--obsidian);
+  color: var(--bone);
+  -webkit-text-size-adjust: 100%;
+  /* Keep the scrollbar's space even while the intro locks scrolling, so the page never changes
+     width when the scrollbar appears. */
+  scrollbar-gutter: stable;
+}
+
+html.is-locked {
+  overflow: hidden;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  margin: 0;
+  background: var(--obsidian);
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+p,
+blockquote,
+figure,
+dl,
+dd {
+  margin: 0;
+}
+
+em {
+  font-style: normal;
+}
+
+:focus-visible {
+  outline: 2px solid #c6ebe5;
+  outline-offset: 3px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip {
+  position: fixed;
+  left: 16px;
+  top: 16px;
+  z-index: 200;
+  padding: 10px 16px;
+  background: var(--bone);
+  color: var(--obsidian);
+  border-radius: 999px;
+  transform: translateY(-200%);
+}
+
+.skip:focus {
+  transform: none;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  font-stretch: 112%;
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* The second half of a headline, in the sheen. */
+.sheen {
+  background: var(--sheen);
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: sheen 12s ease-in-out infinite alternate;
+}
+
+@keyframes sheen {
+  from {
+    background-position: 0% 50%;
+  }
+  to {
+    background-position: 100% 50%;
+  }
+}
+
+/* Wide, heavy capitals for every headline. */
+.title,
+.beat__title {
+  font-weight: 800;
+  font-stretch: var(--wide);
+  line-height: 0.92;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+}
+
+.line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.line > span {
+  display: inline-block;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 0 26px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  font-stretch: 112%;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition:
+    background-color 0.3s,
+    color 0.3s,
+    border-color 0.3s,
+    transform 0.4s var(--ease);
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.button--sheen {
+  background: var(--sheen);
+  background-size: 220% 100%;
+  color: var(--obsidian);
+  transition:
+    background-position 0.8s var(--ease),
+    transform 0.4s var(--ease);
+}
+
+.button--sheen:hover {
+  background-position: 100% 50%;
+}
+
+.button--ghost {
+  border-color: var(--line-strong);
+  background: rgba(236, 235, 230, 0.04);
+}
+
+.button--ghost:hover {
+  background: var(--bone);
+  border-color: var(--bone);
+  color: var(--obsidian);
+}
+
+.link {
+  font-size: 12px;
+  font-weight: 600;
+  font-stretch: 112%;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 6px;
+  transition: text-decoration-color 0.3s;
+}
+
+.link:hover {
+  text-decoration-color: var(--bone);
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field > span {
+  font-size: 12px;
+  font-weight: 600;
+  font-stretch: 112%;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.field > span em {
+  margin-left: 6px;
+  color: var(--faint);
+  letter-spacing: 0.08em;
+  text-transform: none;
+}
+
+.field input {
+  width: 100%;
+  padding: 10px 0 12px;
+  border: 0;
+  border-bottom: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: transparent;
+  font-size: 19px;
+  transition: border-color 0.3s;
+}
+
+.field input::placeholder {
+  color: rgba(236, 235, 230, 0.25);
+}
+
+.field input:focus {
+  outline: none;
+  border-color: var(--bone);
+}
+
+/* A text message, as the customer sees it. */
+.bubble {
+  padding: 12px 14px;
+  border-radius: 18px 18px 18px 6px;
+  background: rgba(236, 235, 230, 0.12);
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sheen {
+    animation: none;
+  }
+}

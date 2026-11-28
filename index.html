@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Obsidian Detail | Car detailing in Cobham, Surrey</title>
+    <meta name="description" content="Obsidian Detail is a fictional car detailing studio in Surrey, created as a concept by Trizen Technologies." />
+    <meta name="theme-color" content="#09090b" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#services">Skip the opening</a>
+
+    <div class="intro" data-intro aria-hidden="true">
+      <p class="intro__word" data-intro-word>
+        <span class="mask"><span>O</span></span><span class="mask"><span>B</span></span><span class="mask"><span>S</span></span><span class="mask"><span>I</span></span><span class="mask"><span>D</span></span><span class="mask"><span>I</span></span><span class="mask"><span>A</span></span><span class="mask"><span>N</span></span>
+      </p>
+      <p class="intro__note label" data-intro-note>Detail studio · Surrey</p>
+      <span class="intro__bar"><i data-intro-bar></i></span>
+    </div>
+
+    <header class="nav" data-nav>
+      <a class="nav__logo" href="#top" aria-label="Obsidian Detail, back to the start">OBSIDIAN</a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#proof">Our work</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a class="nav__book" href="#book"><span>Book a detail</span></a>
+    </header>
+
+    <main id="main">
+      <!-- The opening: a dirty 911 you rinse clean by scrolling. -->
+      <section class="hero" id="top" data-hero aria-label="A dirty Porsche 911 that you rinse clean by scrolling">
+        <div class="hero__stage">
+          <img class="hero__poster" src="media/hero/wide/dirty.webp" alt="" />
+          <canvas class="hero__canvas" data-stage aria-hidden="true"></canvas>
+          <div class="hero__shade" aria-hidden="true"></div>
+
+          <div class="hero__copy">
+            <div class="beat" data-beat>
+              <p class="label beat__kicker" data-fade data-for-line>Obsidian Detail · Cobham, Surrey</p>
+              <h1 class="beat__title">
+                <span class="line"><span>Arrive</span></span>
+                <span class="line"><span class="sheen">filthy.</span></span>
+              </h1>
+            </div>
+            <div class="beat" data-beat>
+              <p class="label beat__kicker" data-fade>Your turn</p>
+              <h2 class="beat__title">
+                <span class="line"><span>Go on,</span></span>
+                <span class="line"><span class="sheen">rinse it.</span></span>
+              </h2>
+            </div>
+          </div>
+
+          <p class="hero__cue label" data-cue aria-hidden="true"><span>Scroll</span><i></i></p>
+          <p class="hero__meter label" data-meter aria-hidden="true"><span>Rinse</span><b data-meter-value>0%</b></p>
+        </div>
+      </section>
+
+      <section class="section services" id="services" aria-labelledby="services-title">
+        <header class="section__head">
+          <p class="folio" data-reveal><span>02</span><span>Services &amp; prices</span></p>
+          <h2 class="title" id="services-title" data-rise>
+            <span class="line"><span>Pick your car.</span></span>
+            <span class="line"><span class="sheen">See the price.</span></span>
+          </h2>
+          <p class="deck" data-reveal>Every price includes VAT and is fixed before we start. No surprises at collection.</p>
+        </header>
+
+        <div class="sizes" role="radiogroup" aria-label="Size of car" data-size-tabs data-reveal></div>
+        <div class="packages" data-packages></div>
+
+        <div class="extras">
+          <article class="care" data-reveal>
+            <p class="label">For coated cars</p>
+            <h3 class="care__name">Obsidian Care</h3>
+            <p class="care__price"><span>£65</span><em>a month</em></p>
+            <ul class="care__list">
+              <li>A maintenance wash every month</li>
+              <li>Coating top-up every six months</li>
+              <li>First pick of Saturday slots</li>
+            </ul>
+          </article>
+          <article class="layers" data-reveal>
+            <div class="layers__text">
+              <p class="label">What ceramic actually is</p>
+              <h3 class="layers__title">A layer of glass, <span class="sheen">thinner than a hair.</span></h3>
+              <p>It bonds to the clear coat and hardens. Dirt can't grip it, water beads and runs off, and it keeps the gloss for five years.</p>
+            </div>
+            <svg class="layers__art" viewBox="0 0 520 260" role="img" aria-labelledby="layers-desc">
+              <desc id="layers-desc">Three layers: the paint at the bottom, the clear coat over it, and the ceramic coating on top, with a bead of water sitting on it.</desc>
+              <defs>
+                <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#c6ebe5" />
+                  <stop offset="0.5" stop-color="#e2d6fb" />
+                  <stop offset="1" stop-color="#f7e8cc" />
+                </linearGradient>
+                <radialGradient id="bead" cx="0.38" cy="0.32" r="0.7">
+                  <stop offset="0" stop-color="#ffffff" stop-opacity="0.9" />
+                  <stop offset="0.45" stop-color="#cfe2fa" stop-opacity="0.35" />
+                  <stop offset="1" stop-color="#cfe2fa" stop-opacity="0.08" />
+                </radialGradient>
+              </defs>
+              <g class="layers__slab layers__slab--paint">
+                <path d="M30 196 210 150 390 196 210 242Z" fill="#1d1e22" stroke="rgba(236,235,230,0.18)" />
+                <text x="404" y="200">Paint</text>
+              </g>
+              <g class="layers__slab layers__slab--clear">
+                <path d="M30 166 210 120 390 166 210 212Z" fill="#2a2c31" fill-opacity="0.75" stroke="rgba(236,235,230,0.24)" />
+                <text x="404" y="170">Clear coat</text>
+              </g>
+              <g class="layers__slab layers__slab--glass">
+                <path d="M30 140 210 94 390 140 210 186Z" fill="url(#glass)" fill-opacity="0.22" stroke="url(#glass)" stroke-width="1.5" />
+                <text x="404" y="140">Ceramic</text>
+              </g>
+              <ellipse class="layers__bead" cx="214" cy="118" rx="26" ry="20" fill="url(#bead)" stroke="rgba(255,255,255,0.5)" />
+            </svg>
+          </article>
+        </div>
+      </section>
+
+      <section class="section proof" id="proof" aria-labelledby="proof-title">
+        <header class="section__head">
+          <p class="folio" data-reveal><span>03</span><span>Our work</span></p>
+          <h2 class="title" id="proof-title" data-rise>
+            <span class="line"><span>Drag the line.</span></span>
+            <span class="line"><span class="sheen">See the difference.</span></span>
+          </h2>
+          <p class="deck" data-reveal>The same car, before and after. Drag across each one.</p>
+        </header>
+
+        <div class="compares">
+          <figure class="compare compare--wide" data-compare data-reveal>
+            <div class="compare__frame">
+              <img class="compare__after" src="media/proof/exterior-after.webp" width="1100" height="825" loading="lazy" alt="The 911 after a full detail: deep black paint with mirror reflections" />
+              <img class="compare__before" src="media/proof/exterior-before.webp" width="1100" height="825" loading="lazy" alt="The same 911 before: dull paint and road grime" />
+              <span class="compare__handle" aria-hidden="true"><i></i></span>
+              <span class="compare__tag compare__tag--before label" aria-hidden="true">Before</span>
+              <span class="compare__tag compare__tag--after label" aria-hidden="true">After</span>
+              <input type="range" min="0" max="100" value="50" aria-label="Compare before and after: the whole car" />
+            </div>
+            <figcaption><strong>The whole car</strong> Ceramic Coating · Performance</figcaption>
+          </figure>
+          <figure class="compare" data-compare data-reveal>
+            <div class="compare__frame">
+              <img class="compare__after" src="media/proof/paint-after.webp" width="900" height="675" loading="lazy" alt="The bonnet after correction: straight, clean reflections" />
+              <img class="compare__before" src="media/proof/paint-before.webp" width="900" height="675" loading="lazy" alt="The bonnet before: swirl marks around every reflection" />
+              <span class="compare__handle" aria-hidden="true"><i></i></span>
+              <span class="compare__tag compare__tag--before label" aria-hidden="true">Before</span>
+              <span class="compare__tag compare__tag--after label" aria-hidden="true">After</span>
+              <input type="range" min="0" max="100" value="50" aria-label="Compare before and after: swirls on the bonnet" />
+            </div>
+            <figcaption><strong>Swirls</strong> Paint Correction</figcaption>
+          </figure>
+          <figure class="compare" data-compare data-reveal>
+            <div class="compare__frame">
+              <img class="compare__after" src="media/proof/front-after.webp" width="680" height="510" loading="lazy" alt="The front bumper and headlights after: clean and bright" />
+              <img class="compare__before" src="media/proof/front-before.webp" width="680" height="510" loading="lazy" alt="The front bumper and headlights before: road spray and grime" />
+              <span class="compare__handle" aria-hidden="true"><i></i></span>
+              <span class="compare__tag compare__tag--before label" aria-hidden="true">Before</span>
+              <span class="compare__tag compare__tag--after label" aria-hidden="true">After</span>
+              <input type="range" min="0" max="100" value="50" aria-label="Compare before and after: the front bumper" />
+            </div>
+            <figcaption><strong>Road spray</strong> Maintenance Valet</figcaption>
+          </figure>
+          <figure class="compare" data-compare data-reveal>
+            <div class="compare__frame">
+              <img class="compare__after" src="media/proof/wheels-after.webp" width="490" height="367" loading="lazy" alt="The alloys and sills after: bright silver, clean black" />
+              <img class="compare__before" src="media/proof/wheels-before.webp" width="490" height="367" loading="lazy" alt="The alloys and sills before: brake dust and dried grime" />
+              <span class="compare__handle" aria-hidden="true"><i></i></span>
+              <span class="compare__tag compare__tag--before label" aria-hidden="true">Before</span>
+              <span class="compare__tag compare__tag--after label" aria-hidden="true">After</span>
+              <input type="range" min="0" max="100" value="50" aria-label="Compare before and after: wheels and sills" />
+            </div>
+            <figcaption><strong>Brake dust</strong> Wheels &amp; arches</figcaption>
+          </figure>
+        </div>
+
+        <div class="reviews">
+          <p class="reviews__score" data-reveal>
+            <span class="reviews__rating">4.9</span>
+            <span class="reviews__stars" aria-hidden="true">★★★★★</span>
+            <span class="label">212 reviews on Google</span>
+          </p>
+          <blockquote class="quote" data-reveal>
+            <p>“Picked the Cayman up on Saturday and just stood there for a minute. It looks deeper than the day I bought it.”</p>
+            <footer><strong>Richard H.</strong> Porsche Cayman</footer>
+          </blockquote>
+          <blockquote class="quote" data-reveal>
+            <p>“They collected the Range Rover from the office and had it back by six. I didn’t lift a finger.”</p>
+            <footer><strong>Priya S.</strong> Range Rover Sport</footer>
+          </blockquote>
+          <blockquote class="quote" data-reveal>
+            <p>“Three winters of M25 grime, gone in a day. Now it rinses clean with a hose.”</p>
+            <footer><strong>Tom W.</strong> Audi RS6 Avant</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section book" id="book" aria-labelledby="book-title">
+        <header class="section__head">
+          <p class="folio" data-reveal><span>04</span><span>Book</span></p>
+          <h2 class="title" id="book-title" data-rise>
+            <span class="line"><span>Booked in</span></span>
+            <span class="line"><span class="sheen">thirty seconds.</span></span>
+          </h2>
+          <p class="deck" data-reveal>Choose the car, the work and a time. We text to confirm, and again the day before.</p>
+        </header>
+
+        <div class="book__body">
+          <form class="book__form" data-book-form novalidate data-reveal>
+            <fieldset class="step">
+              <legend><span>1</span>Your car</legend>
+              <div class="choices choices--sizes" data-sizes></div>
+            </fieldset>
+            <fieldset class="step">
+              <legend><span>2</span>The work</legend>
+              <div class="choices choices--work" data-work></div>
+            </fieldset>
+            <fieldset class="step">
+              <legend><span>3</span>When</legend>
+              <div class="choices choices--days" data-days></div>
+              <p class="step__sub label">Drop-off time</p>
+              <div class="choices choices--times" data-times></div>
+              <label class="toggle">
+                <input type="checkbox" name="collect" data-collect />
+                <span class="toggle__track" aria-hidden="true"><i></i></span>
+                <span class="toggle__text">Collect and deliver <em><span data-collect-price></span> · <span data-collect-miles></span></em></span>
+              </label>
+            </fieldset>
+            <fieldset class="step">
+              <legend><span>4</span>Your details</legend>
+              <div class="fields">
+                <label class="field"><span>Name</span><input name="name" autocomplete="name" placeholder="James Carter" required /></label>
+                <label class="field"><span>Mobile</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="07700 900123" required /></label>
+                <label class="field field--wide"><span>Email <em>optional</em></span><input name="email" type="email" autocomplete="email" placeholder="you@example.com" /></label>
+              </div>
+            </fieldset>
+            <button type="submit" hidden>Confirm booking</button>
+          </form>
+
+          <aside class="summary" aria-label="Your booking" data-reveal>
+            <p class="label">Your booking</p>
+            <dl class="summary__rows">
+              <div><dt>Car</dt><dd data-sum="car"></dd></div>
+              <div><dt>Work</dt><dd data-sum="work"></dd></div>
+              <div><dt>When</dt><dd data-sum="when"></dd></div>
+              <div><dt>Handover</dt><dd data-sum="handover"></dd></div>
+              <div><dt>Ready</dt><dd data-sum="back"></dd></div>
+            </dl>
+            <p class="summary__total"><span>Total</span><strong data-sum="total"></strong></p>
+            <button class="button button--sheen summary__confirm" type="button" data-confirm><span>Confirm booking</span></button>
+            <p class="summary__note">Nothing to pay now. Pay on collection.</p>
+            <p class="summary__error" data-book-error role="alert"></p>
+          </aside>
+
+          <div class="booked" data-booked hidden>
+            <div class="booked__text">
+              <p class="label" data-booked-rise>Booking confirmed</p>
+              <h3 class="booked__title" tabindex="-1" data-booked-rise>You’re booked in, <span class="sheen" data-booked-name></span></h3>
+              <p class="booked__when" data-booked-when data-booked-rise></p>
+              <p class="booked__next" data-booked-rise>
+                That text went out the moment you pressed confirm. Now see the same booking from the other side: what the owner sees, and everything that happens next without them lifting a finger.
+              </p>
+              <div class="booked__actions" data-booked-rise>
+                <a class="button button--sheen" href="owner.html"><span>See what the owner sees</span></a>
+                <button class="link" type="button" data-book-again>Change the booking</button>
+              </div>
+              <p class="booked__note" data-booked-rise>This is a demonstration. No booking was made and no text was sent.</p>
+            </div>
+            <div class="phone" aria-hidden="true">
+              <div class="phone__screen">
+                <p class="phone__time" data-phone-time>09:41</p>
+                <p class="phone__from">OBSIDIAN</p>
+                <p class="phone__label">Text message · now</p>
+                <div class="phone__thread">
+                  <div class="bubble bubble--typing" data-typing><i></i><i></i><i></i></div>
+                  <p class="bubble" data-sms hidden></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section visit" id="visit" aria-labelledby="visit-title">
+        <header class="section__head">
+          <p class="folio" data-reveal><span>05</span><span>Visit</span></p>
+          <h2 class="title" id="visit-title" data-rise>
+            <span class="line"><span>Two minutes</span></span>
+            <span class="line"><span class="sheen">off the M25.</span></span>
+          </h2>
+        </header>
+        <div class="visit__body">
+          <div class="visit__text" data-reveal>
+            <p class="visit__status" data-open-status></p>
+            <address>Unit 4, Mill Lane Works<br />Cobham, Surrey<br />KT11</address>
+            <p class="visit__phone"><a href="tel:+441632960418">01632 960 418</a></p>
+            <p><a class="button button--ghost" data-directions href="https://www.google.com/maps" target="_blank" rel="noopener"><span>Get directions</span></a></p>
+            <table class="visit__hours" data-hours><tbody></tbody></table>
+            <p class="visit__note">Collection and delivery within 15 miles, from home or the office.</p>
+          </div>
+          <div class="visit__map" data-map data-reveal>
+            <!-- The live map draws over this once it has loaded; this stays if it can't. -->
+            <svg viewBox="0 0 600 460" aria-hidden="true">
+              <g class="map__fields">
+                <path d="M0 0h600v460H0z" />
+              </g>
+              <path class="map__road map__road--big" d="M-20 120C120 150 260 120 360 60S540 -10 620 20" />
+              <path class="map__road map__road--big" d="M90 480C160 380 230 300 300 250S470 140 620 120" />
+              <path class="map__road" d="M300 250C320 290 330 330 380 350S470 360 500 400" />
+              <path class="map__road" d="M-20 300C80 290 180 300 300 250" />
+              <path class="map__route" d="M360 60C340 120 320 190 300 250C320 290 330 330 380 350" />
+              <g class="map__junction" transform="translate(360 60)"><circle r="12" /><text x="18" y="5">J10</text></g>
+              <text class="map__label" x="470" y="40">M25</text>
+              <text class="map__label" x="140" y="430">A3</text>
+              <text class="map__street" x="180" y="290">Cobham</text>
+              <text class="map__street" x="404" y="384">Mill Lane</text>
+              <g class="map__pin" transform="translate(380 350)">
+                <circle r="34" class="map__pulse" />
+                <circle r="9" />
+              </g>
+              <text class="map__name" x="402" y="338">Obsidian</text>
+            </svg>
+            <div class="visit__live" data-map-live role="region" aria-label="Map showing Obsidian Detail in Cobham, near junction 10 of the M25"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="close" id="trizen" aria-label="Built by Trizen">
+        <img class="close__photo" src="media/stills/morning.webp" alt="" loading="lazy" />
+        <p class="close__mark" data-reveal><span>TRIZEN</span><span class="label">A concept by Trizen Technologies</span></p>
+        <h2 class="close__title" data-rise>
+          <span class="line"><span>Imagine this</span></span>
+          <span class="line"><span>for <span class="sheen" data-for-shop>your studio</span>.</span></span>
+        </h2>
+        <p class="close__body" data-reveal>The website, the thirty-second booking, and the owner’s side that confirms, reminds and asks for reviews on its own.</p>
+        <div class="close__actions" data-reveal>
+          <a class="button button--sheen" href="https://www.trizentechnologies.com/contact" target="_blank" rel="noopener"><span>Built by Trizen</span></a>
+          <a class="link" href="owner.html">See the owner’s side</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <p class="footer__line">Arrive filthy.<br /><span class="sheen">Leave obsidian.</span></p>
+        <nav class="footer__links" aria-label="Footer">
+          <div>
+            <p class="label">Studio</p>
+            <a href="#services">Services &amp; prices</a>
+            <a href="#proof">Our work</a>
+            <a href="#book">Book a detail</a>
+            <a href="#visit">Visit</a>
+          </div>
+          <div>
+            <p class="label">Open</p>
+            <span>Mon–Fri 8am to 6pm</span>
+            <span>Saturday 9am to 4pm</span>
+            <span>Sunday closed</span>
+          </div>
+          <div>
+            <p class="label">Trizen</p>
+            <a href="https://trizentechnologies.com" target="_blank" rel="noopener">Built by Trizen</a>
+            <a href="https://www.trizentechnologies.com/contact" target="_blank" rel="noopener">Contact</a>
+            <a href="owner.html">The owner’s side</a>
+          </div>
+        </nav>
+      </div>
+      <p class="footer__word" aria-hidden="true">OBSIDIAN</p>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Obsidian Detail</span>
+        <span>A fictional studio, created as a concept by Trizen Technologies.</span>
+        <a href="#top">Back to the start</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
